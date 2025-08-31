@@ -1,0 +1,60 @@
+<!--DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="style1.css">
+<script src="script.js"></script>
+
+    </head>
+    <body>
+    <div class="container">
+        <div class="header">
+    <h1>To Do list </h1>
+    <div class="subtitle">Stay organised, stay productive</div>
+    </div>
+    <div class="input-container">
+        <input type="text" id="taskInput" placeholder="tasks need to be done!" maxlength="100">
+        <button id="addBtn">Add Task</button>
+    </div>
+    <div class="tasks-container" id="tasksContainer">
+            <div class="empty-state">
+                <div class="empty-state-icon">📝</div>
+                <div class="empty-state-text">No tasks yet</div>
+                <div class="empty-state-subtext">Add a task above to get started!</div>
+            </div>
+        </div>
+        </div>
+        
+</body>
+</html>-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style1.css">
+  <!-- Charger JS en defer pour éviter les bugs -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>To Do List</h1>
+      <div class="subtitle">Stay organised, stay productive</div>
+    </div>
+
+    <!-- Input -->
+    <div class="input-container">
+      <input type="text" id="taskInput" placeholder="Tasks need to be done!" maxlength="100">
+      <button id="addBtn">Add Task</button>
+    </div>
+
+    <!-- Tasks list -->
+    <ul id="tasksContainer" class="tasks-container">
+      <!-- Les tâches seront générées par JS -->
+    </ul>
+  </div>
+</body>
+</html>

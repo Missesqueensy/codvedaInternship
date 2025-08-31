@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS -->
+    <link rel="stylesheet" href="portfolio.css">
+    <!-- Boxicons pour les icônes -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Ahlame Laouad Portfolio</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="logo">Portfolio</a>
+        <ul>
+            <li><a href="#About">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="bars-animation">
+        <div class="bar" style="--i:6"></div>
+        <div class="bar" style="--i:5"></div>
+        <div class="bar" style="--i:4"></div>
+        <div class="bar" style="--i:3"></div>
+        <div class="bar" styla="--i:2"></div>
+        <div class="bar" style="--i:1"></div>
+    </div>
+    <section class="home" id="About">
+        <div class="home-info">
+            <h1>AHLAME LAOUAD</h1>
+            <h2>I'm a Web Developer</h2>
+            <p>
+                Hi! I’m a passionate software engineer with a strong foundation in web development and computer science. 
+                I specialize in creating clean, responsive, and user-friendly interfaces using HTML, CSS, and JavaScript. 
+                I have experience with databases and backend programming. I enjoy building projects from scratch, 
+                solving real-world problems with code, and continuously learning new technologies to enhance my skills. 
+                My goal is to deliver innovative and efficient solutions while crafting digital experiences that are both functional and visually appealing.
+            </p>
+            <div class="btn-sci">
+                <a href="#" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href="#"><i class='bx bxl-github'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="pro img.jpeg" alt="my pic">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-cards">
+            <div class="card">
+            <h3>E-learning Platform</h3>
+            <p>Online platform with courses, user authentication and admin dashboard</p>
+        </div>
+        <div class="card">
+            <h3>To Do List App</h3>
+            <p>Simple task manager built with HTML, CSS and JavaScript</p>
+        </div>
+        <div class="card">
+            <h3>Spotify Album Finder</h3>
+            <p>simple app asks for singer's name and finds his albums</p>
+        </div>
+        </div>
+    </section>
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <div class="skills-list">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">PHP</div>
+                <div class="skill">Java</div>
+                <div class="skill">C</div>
+                <div class="skill">C++</div>
+                <div class="skill">PHP</div>
+                <div class="skill">MYSQL</div>
+                <div class="skill">Laravel</div>
+            </div>
+        </ul>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </section>
+</body>
+</html>
